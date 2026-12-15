@@ -1,5 +1,6 @@
 {
   "name": "dignite-seo",
+  "displayName": "Dignite SEO",
   "version": "0.1.0",
   "description": "Assess a website and guide its SEO with Dignite SEO: a deep assessment with an improvement plan, and answers from a rule library with evidence grades. It says what to change; the change is made with your own tools.",
   "author": {
