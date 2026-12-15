@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dignite-seo",
+  "version": "0.1.0",
+  "description": "Assess a website and guide its SEO with Dignite SEO: a deep assessment with an improvement plan, and answers from a rule library with evidence grades. It says what to change; the change is made with your own tools.",
+  "author": {
+    "name": "Dignite Inc.",
+    "url": "https://dignite.com"
+  },
+  "homepage": "https://dignite.com/website-ai-seo/ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "ai-search",
+    "site-audit",
+    "technical-seo",
+    "structured-data"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dignite SEO",
+        "shortDescription": "Assess a site, guide its SEO",
+        "longDescription": "Dignite SEO assesses a website and guides the work on its SEO.\n\nDeep assessment. Dignite's server crawls the site and returns two scores that are not added up - how far the conditions are met for AI assistants to name the business and describe it rightly, and how much of the site has no serious technical problem - with the problems found, their evidence, and an improvement plan in the order to do it.\n\nAnswers from a rule library. SEO questions are answered from rules that each carry an evidence grade and a source. Where the library has nothing, the answer says so.\n\nSuggestions, not changes. Each step of the plan and each answer says what to change and why. Dignite SEO changes nothing on the site: the change is made with the user's own tools, such as the site's CMS or a connector that writes to it, or by the user. Once it is made, the server reads the live page to check it and gives the entry for evaluating it later.\n\nThe server reads the public website only. It needs a Dignite account. It does not build websites, and it makes no promise of traffic, rankings or what an AI assistant will answer.",
+        "developerName": "Dignite Inc.",
+        "category": "Business & Operations",
+        "capabilities": [
+          "Assess a whole website",
+          "Answer SEO questions from a rule library",
+          "Check a change on the live page once it is made"
+        ],
+        "websiteURL": "https://dignite.com/website-ai-seo/ai-plugin",
+        "supportURL": "https://dignite.com/contact",
+        "privacyPolicyURL": "https://dignite.com/privacy-policy",
+        "termsOfServiceURL": "https://dignite.com/terms-of-service",
+        "defaultPrompt": [
+          "Assess my website and tell me what to fix first.",
+          "Is it safe to change the addresses of my product pages?",
+          "What should my home page's title be?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

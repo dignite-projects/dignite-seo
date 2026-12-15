@@ -1,0 +1,25 @@
+{
+  "name": "dignite-seo",
+  "version": "0.1.0",
+  "description": "Assess a website and guide its SEO with Dignite SEO: a deep assessment with an improvement plan, and answers from a rule library with evidence grades. It says what to change; the change is made with your own tools.",
+  "author": {
+    "name": "Dignite Inc.",
+    "url": "https://dignite.com"
+  },
+  "homepage": "https://dignite.com/website-ai-seo/ai-plugin",
+  "repository": "https://github.com/dignite-projects/dignite-seo",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://dignite.com/website-ai-seo/ai-plugin",
+  "supportUrl": "https://dignite.com/contact",
+  "privacyPolicyUrl": "https://dignite.com/privacy-policy",
+  "termsOfServiceUrl": "https://dignite.com/terms-of-service",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "ai-search",
+    "site-audit",
+    "technical-seo",
+    "structured-data"
+  ]
+}

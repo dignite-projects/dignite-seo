@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seo": {
+      "type": "http",
+      "url": "https://api.dignite.com/seo-mcp"
+    }
+  }
+}
