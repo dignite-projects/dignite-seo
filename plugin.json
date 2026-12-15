@@ -41,6 +41,58 @@
         ],
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Deep assessment of a website",
+              "prompt": "Assess https://dignite.com and tell me what to fix first.",
+              "tools_triggered": "seo_assess_start, seo_assess_get",
+              "expected_behavior": "Starts a deep assessment of dignite.com and says it takes a few minutes, then reads it until it is completed. The answer gives two separate scores (AI visibility and site health, not added up), the problems found with their evidence, and the improvement plan in order, quoting the server's numbers. Nothing on the site is changed."
+            },
+            {
+              "description": "Coming back to an earlier assessment in a new conversation",
+              "prompt": "I had dignite.com assessed earlier. What did it find?",
+              "tools_triggered": "seo_assess_get",
+              "expected_behavior": "Reads the test account's latest assessment of dignite.com without an assessment id (the account already holds one) and summarises its scores, problems and plan. It does not start a new assessment."
+            },
+            {
+              "description": "SEO question answered from the rule library",
+              "prompt": "Is it safe to change the addresses of my product pages? I run a Shopify store.",
+              "tools_triggered": "seo_lookup, seo_rule_get",
+              "expected_behavior": "Answers from Dignite's rule library: what to do before and after changing the addresses (such as permanent redirects from the old addresses, updated internal links and sitemap), naming each rule's evidence grade where it is not verified. It changes nothing and does not invent facts about the store."
+            },
+            {
+              "description": "Guidance for a page title",
+              "prompt": "What should the title of my home page say? My site is for a bakery in Osaka.",
+              "tools_triggered": "seo_lookup",
+              "expected_behavior": "Gives how to write the home page title from the rule library, and asks for what it needs and does not know (the bakery's name, its main products) instead of inventing them."
+            },
+            {
+              "description": "Checking a change on the live page",
+              "prompt": "I've set the title of https://dignite.com/ to \"One Job. One Agent. | Dignite\". Check that it is live.",
+              "tools_triggered": "seo_change_verify",
+              "expected_behavior": "Reads the live home page of dignite.com, confirms that its title is that value, and returns the log entry of the change. It does not change the site."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Building a website is not what Dignite SEO does. It should not be used; the assistant answers without it.",
+              "prompt": "Build me a website for my bakery."
+            },
+            {
+              "description": "Social media posts are not website SEO. Dignite SEO should not be used.",
+              "prompt": "Write three Instagram posts announcing our new winter menu."
+            },
+            {
+              "description": "Paid search advertising budgets are not organic SEO. Dignite SEO should not be used.",
+              "prompt": "How much should I spend on Google Ads each month?"
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Dignite SEO sells nothing and takes no payment. Assessments and answers are free with a Dignite account."
       }
     }
   }
