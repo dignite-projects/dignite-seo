@@ -6,7 +6,7 @@ description: Use before answering any SEO or AI-search (GEO, LLMO, AIO) question
 # Look it up, then answer
 
 Look the question up before answering it, also when the answer seems plain. The library holds what was
-measured on real sites, with a grade for each rule, and that is what the user installed this for. An answer
+measured on real sites, with a grade for each rule, and that is why the user added Dignite SEO. An answer
 from memory has neither.
 
 If the connector's tools are not available, stop: tell the user that the Dignite SEO

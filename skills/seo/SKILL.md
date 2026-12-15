@@ -21,7 +21,7 @@ nothing measured to stand on.
 
 | The user wants | Skill |
 |---|---|
-| The site assessed, audited or scored; to know what is wrong or what to fix first; to see what earlier changes did; or they come with a quick-assessment report from dignite.com | `seo-assess` |
+| The site assessed, audited or scored; to know what is wrong or what to fix first; to see what earlier changes did; or they come with a quick-assessment report from Dignite's website | `seo-assess` |
 | An answer: how something in SEO works, whether to do something, why something happened - or whether and how to make a change they have in mind | `seo-answer` |
 
 - One job fits: do it without asking which.

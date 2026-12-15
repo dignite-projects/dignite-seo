@@ -1,6 +1,6 @@
 ---
 name: seo-assess
-description: Runs a deep assessment of the user's website with the Dignite SEO connector and walks through the result - two scores, the problems found with their evidence, and an improvement plan in the order to do it. Use when the user wants their site assessed, audited, checked or scored as a whole, asks what is wrong with it or what to fix first, comes from a quick assessment on dignite.com, or wants to see what their changes did since the last assessment. The scores and findings are what Dignite's server measured by crawling the site; they are quoted, never estimated.
+description: Runs a deep assessment of the user's website with the Dignite SEO connector and walks through the result - two scores, the problems found with their evidence, and an improvement plan in the order to do it. Use when the user wants their site assessed, audited, checked or scored as a whole, asks what is wrong with it or what to fix first, comes from a quick assessment on Dignite's website, or wants to see what their changes did since the last assessment. The scores and findings are what Dignite's server measured by crawling the site; they are quoted, never estimated.
 ---
 
 # Deep assessment

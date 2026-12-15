@@ -3,22 +3,10 @@
 A plugin that assesses a website and guides the work on its SEO. It is a set of skills over one connector: the
 measuring and the judging are done by Dignite's server, and the skills hold the order in which the work goes.
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```
-/plugin install dignite-seo --marketplace dignite-projects/dignite-seo
-```
-
-On older versions, add the marketplace first, then install:
-
-```
-/plugin marketplace add dignite-projects/dignite-seo
-/plugin install dignite-seo@dignite
-```
-
-Then sign in with a Dignite account when the connector asks, and say, for example, "Assess https://example.com and tell me what to fix first."
+Add Dignite SEO from Claude's plugin directory. Then sign in with a Dignite account when the connector
+asks, and say, for example, "Assess https://example.com and tell me what to fix first."
 
 ## What it does
 
