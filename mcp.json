@@ -10,6 +10,11 @@
             "type": "oauth",
             "authorizationUrl": "https://id.dignite.com/connect/authorize",
             "tokenUrl": "https://id.dignite.com/connect/token",
+            "resource": "https://api.dignite.com/seo-mcp",
+            "baseScopes": [
+              "SiteService",
+              "offline_access"
+            ],
             "client": {
               "mode": "cimd"
             }
